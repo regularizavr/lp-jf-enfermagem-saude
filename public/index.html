@@ -217,5 +217,6 @@ function calc(){const n=N('a')+N('b'),h=N('c');if(!n||!h)return E('Preencha os p
 R([['Horas no mês',F1(m)],['Média por semana',F1(w),w>42.05],['Acima de 42 h, por semana',F1(Math.max(0,w-42)),w>42.05]],w>42.05?'A média passa do limite. A norma coletiva deve prever compensação ou pagamento de horas extras.':w>40.05?'Está no limite atual, mas passa das 40 horas que valerão em 16/12/2027.':'A média está dentro dos dois limites.')}
 $('tool').addEventListener('input',calc);calc()})()</script>
 <script>new IntersectionObserver(x=>document.querySelector('.float').classList.toggle('on',!x[0].isIntersecting)).observe(document.querySelector('.hero'))</script>
+<script>(()=>{const s=t=>{try{navigator.webdriver||navigator.sendBeacon('https://medicao.ricardosilvaadvocacia.com.br/c',JSON.stringify({t,r:document.referrer}))}catch(e){}},n=performance.getEntriesByType('navigation')[0];if(!n||n.type==='navigate')s('v');document.addEventListener('click',e=>{const a=e.target.closest&&e.target.closest('a[href*="wa.me"]');if(a)s('w')},true)})()</script>
 </body>
 </html>
